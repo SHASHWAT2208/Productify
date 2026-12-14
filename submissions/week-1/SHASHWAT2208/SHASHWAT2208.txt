@@ -1,0 +1,18 @@
+========================================
+PRODUCTIFY — WEEK 1: OBJECT DISCOVERY
+========================================
+
+1. About Me
+------------
+- **Name:** Shashwat Kushwaha
+- **GitHub:** SHASHWAT2208
+- **College:** MNNIT Allahabad (CSE, 2nd Year)
+- **Background:** I enjoy software engineering, UI systems, and minimalist product design, CP , Also little gamedev.
+- **Design Interests:** Minimalism, functional industrial design, and high-contrast interfaces (inspired by Teenage Engineering and Dieter Rams).
+
+2. My Chosen Everyday Object
+-----------------------------
+- **The What (Your Object):** A mechanical keyboard
+- **The Why (Its Purpose):** Very important for software developers ,emerging engineers and students in both gaming and productivity.
+- **The Who (Its Audience):** College students, developers, and designers for their own task or work .
+- **The Wow (Its USP):**  making the latency much lower because it shortens the delay between pressing a key and seeing the action happen on screen , making keys more comfortable and more functional.
